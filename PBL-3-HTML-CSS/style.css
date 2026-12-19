@@ -1,0 +1,57 @@
+/* Cyber Safe Campus - stylesheet linked from index.html */
+:root { --navy:#071b3b; --blue:#0756a5; --cyan:#52d6f5; --ink:#17233b; --muted:#52627a; --pale:#eaf5ff; --white:#fff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:90px; }
+body { font-family:Arial,Helvetica,sans-serif; background:#f4f8ff; color:var(--ink); line-height:1.65; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid #fbbf24; outline-offset:4px; border-radius:4px; }
+.skip-link { position:absolute; left:-999px; top:8px; background:white; color:var(--navy); padding:10px 14px; z-index:100; }
+.skip-link:focus { left:12px; }
+header { background:var(--navy); color:white; padding:17px 7%; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; position:sticky; top:0; z-index:20; box-shadow:0 5px 20px #00142f25; }
+.brand { font-size:1.25rem; font-weight:800; letter-spacing:.2px; white-space:nowrap; }
+nav { display:flex; gap:22px; flex-wrap:wrap; }
+nav a { color:#eaf6ff; text-decoration:none; font-weight:700; font-size:.94rem; }
+nav a:hover { color:var(--cyan); }
+.hero { min-height:510px; padding:70px 7%; color:white; background:radial-gradient(circle at 78% 45%,#0b68a8 0,#0756a5 25%,transparent 52%),linear-gradient(120deg,#06152d,#092b58 65%,#075b91); display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:35px; overflow:hidden; }
+.eyebrow,.section-tag { color:#066a99; font-weight:800; letter-spacing:2px; font-size:.78rem; }
+.hero .eyebrow { color:#75e3ff; }
+.hero h1 { font-size:clamp(2.7rem,6vw,4.8rem); line-height:1.05; margin:17px 0; letter-spacing:-1.8px; }
+.hero p { max-width:650px; font-size:1.1rem; color:#e5f3ff; }
+.hero-art { width:100%; max-width:490px; justify-self:center; filter:drop-shadow(0 18px 35px #00142f45); }
+.cta { display:inline-block; margin-top:26px; padding:13px 22px; background:var(--cyan); color:#062344; text-decoration:none; border-radius:9px; font-weight:800; transition:transform .2s,background .2s; }
+.cta:hover { transform:translateY(-2px); background:#a5f3fc; }
+section { padding:68px 7%; }
+h2 { color:#09264d; font-size:clamp(1.9rem,4vw,2.6rem); margin:7px 0 12px; line-height:1.2; }
+.intro { max-width:760px; color:var(--muted); margin-bottom:30px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+.card { background:white; padding:25px; border-radius:16px; box-shadow:0 8px 24px #0c2c5210; border:1px solid #e1ebf7; transition:transform .2s,box-shadow .2s; }
+.card:hover { transform:translateY(-4px); box-shadow:0 14px 30px #0c2c5218; }
+.symbol { width:48px; height:48px; display:grid; place-items:center; border-radius:13px; background:#e7f5ff; font-size:1.55rem; }
+.card h3 { color:var(--blue); margin:13px 0 7px; font-size:1.15rem; }
+.card p { color:var(--muted); font-size:.96rem; }
+.tips { background:#e8f4ff; }
+.tips-layout { display:grid; grid-template-columns:1fr .8fr; align-items:center; gap:35px; }
+.tips ul { padding-left:22px; max-width:780px; }
+.tips li { margin:11px 0; padding-left:4px; }
+.tips-art { width:100%; border-radius:20px; box-shadow:0 12px 28px #0c2c5215; }
+.design { background:white; }
+.design .card { background:#f8fbff; }
+.about-box { background:linear-gradient(120deg,#071b3b,#0b4c83); color:white; border-radius:20px; padding:32px; }
+.about-box h2 { color:white; }
+.about-box p { color:#e5f3ff; max-width:850px; }
+.contact-link { color:#72e4ff; font-weight:800; }
+footer { background:#06152d; color:white; text-align:center; padding:30px 7%; }
+footer strong { color:#65ddff; }
+footer p+p { margin-top:6px; color:#c4d5eb; font-size:.94rem; }
+.top-link { display:inline-block; margin-top:12px; color:#8beaff; font-size:.9rem; }
+@media(max-width:800px) { .hero { grid-template-columns:1fr; text-align:center; } .hero p { margin:auto; } .hero-art { max-width:350px; } .tips-layout { grid-template-columns:1fr; } .tips-art { max-width:440px; justify-self:center; } }
+@media(max-width:600px) { header { position:static; padding:16px 6%; } nav { gap:12px 16px; } nav a { font-size:.88rem; } .hero { padding:55px 6%; } section { padding:48px 6%; } .hero h1 { letter-spacing:-1px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
+a.brand{text-decoration:none;color:white}
+.hero .audience{margin-top:14px;font-weight:700;color:#fff}
+.steps{max-width:780px;padding-left:24px}
+.steps li{margin:11px 0}
+.contact{margin-top:24px;padding-top:18px;border-top:1px solid #ffffff40}
+.contact h3{color:#fff;margin-bottom:8px}
+.contact ul{list-style:none}
+.contact li{margin:6px 0;color:#e5f3ff}
